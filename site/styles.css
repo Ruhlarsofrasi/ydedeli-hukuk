@@ -295,3 +295,8 @@ footer a:focus-visible{outline-color:var(--gold)}
   .beam,.pan{transform:none}
   .layer,.hero-progress,.architecture,.art,.orbit{will-change:auto}
 }
+/* İki yana yaslı metin (müşteri isteği, 29.11.2026) */
+.service-inner p,.service-inner li,.about-content p,.principles li{text-align:justify;hyphens:auto}
+.service-inner p:empty{display:none}
+.practice-list{margin:0 45px 16px 0;max-width:950px;color:#EEEAE1c4}
+.practice-list li{margin-bottom:4px;text-align:left}

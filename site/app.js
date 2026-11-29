@@ -10,15 +10,15 @@ const translations = {
     location: 'ANTALYA · TÜRKİYE', hero: 'Law · Consultancy · Mediation', contactInfo: 'Contact details',
     bar: 'Antalya Bar Association · Reg. No. 2727',
     stripName: 'LAWYER YASIN DEDELI', stripBar: 'ANTALYA BAR ASSOCIATION · 2727', stripCity: 'ANTALYA, TÜRKİYE',
-    practiceLabel: 'PRACTICE', practiceTitle: 'Professional practice.',
-    consulting: 'Legal consultancy',
+    practiceLabel: 'PRACTICE', practiceTitle: 'Professional Practice',
+    consulting: 'LEGAL CONSULTANCY',
     consulting1: 'Legal matters are assessed within the framework of the applicable legislation and the documents submitted; legal opinions are given on rights and obligations, and information is provided on the legal remedies available.',
-    consulting2: 'We provide consultancy on drafting the contracts and other documents required for the establishment, continuation or termination of legal relationships between parties, and on the legal review of texts already prepared.',
-    representation: 'Legal representation',
+    consulting2: 'Within the scope of preventive legal review, consultancy is provided on drafting the contracts and other documents required for the establishment, continuation or termination of legal relationships between parties, and on the legal review of texts already prepared.',
+    representation: 'LEGAL REPRESENTATION',
     representation1: 'Our office mainly handles civil and criminal cases as well as enforcement files.',
-    representation2: 'These include construction in return for flats, subcontracting, preliminary sale contracts, purchase and sale, cancellation and registration of title deeds, dissolution of co-ownership, commercial cases, enforcement proceedings, all cases arising from enforcement law, labour cases, law on foreigners, compensation cases arising from traffic and occupational accidents, and other compensation cases.',
-    representation3: 'Insurance, real estate, tenancy, contract, banking, energy, petroleum, family and company law are also among the fields of practice.',
-    mediation: 'Mediation',
+    representation2: 'These include:',
+    representation3: 'Fields of practice also include:', repList1: ['Construction in Return for Flats', 'Subcontracting', 'Preliminary Sale Contracts', 'Purchase and Sale', 'Cancellation and Registration of Title Deeds', 'Dissolution of Co-ownership', 'Commercial Cases', 'Enforcement Proceedings', 'All Cases Arising from Enforcement Law', 'Labour Cases', 'Law on Foreigners', 'Compensation Cases Arising from Traffic and Occupational Accidents, and Other Compensation Cases'], repList2: ['Insurance Law', 'Real Estate Law', 'Tenancy Law', 'Contract Law', 'Banking Law', 'Energy and Petroleum Law', 'Family Law', 'Company Law'],
+    mediation: 'MEDIATION',
     mediation1: 'Since 2022, mandatory and voluntary mediation services have been provided under the Antalya Mediation Bureau in the capacity of specialist mediator in Commercial, Labour and Tenancy Law.',
     mediation2: 'Mediation aims for the parties to reach an agreement on resolving the dispute amicably, in a short time and at lower cost, without being exposed to long and exhausting judicial proceedings that place a financial burden on them.',
     mediation3: 'Mediation is a process conducted with the participation of an impartial and independent third person who helps the parties negotiate the dispute and form their own solution. Confidentiality and equality of the parties are fundamental to the meetings. The mediator does not rule on the dispute as a judge would; the parties decide whether an agreement is reached.',
@@ -43,15 +43,15 @@ const translations = {
     location: 'АНТАЛЬЯ · ТУРЦИЯ', hero: 'Право · Консультации · Медиация', contactInfo: 'Контактная информация',
     bar: 'Коллегия адвокатов Антальи · № 2727',
     stripName: 'АДВОКАТ ЯСИН ДЕДЕЛИ', stripBar: 'КОЛЛЕГИЯ АДВОКАТОВ АНТАЛЬИ · 2727', stripCity: 'АНТАЛЬЯ, ТУРЦИЯ',
-    practiceLabel: 'ДЕЯТЕЛЬНОСТЬ', practiceTitle: 'Профессиональная деятельность.',
-    consulting: 'Юридические консультации',
+    practiceLabel: 'ДЕЯТЕЛЬНОСТЬ', practiceTitle: 'Профессиональная деятельность',
+    consulting: 'ЮРИДИЧЕСКИЕ КОНСУЛЬТАЦИИ',
     consulting1: 'Правовые вопросы рассматриваются с учётом применимого законодательства и представленных документов; даются юридические заключения о правах и обязанностях, предоставляется информация о возможных правовых способах защиты.',
-    consulting2: 'Мы консультируем по вопросам составления договоров и иных документов, необходимых для установления, продолжения или прекращения правовых отношений между сторонами, а также по вопросам правовой проверки ранее подготовленных текстов.',
-    representation: 'Адвокатская деятельность',
+    consulting2: 'В рамках превентивной правовой проверки оказываются консультации по составлению договоров и иных документов, необходимых для установления, продолжения или прекращения правовых отношений между сторонами, а также по правовой проверке ранее подготовленных текстов.',
+    representation: 'АДВОКАТСКАЯ ДЕЯТЕЛЬНОСТЬ',
     representation1: 'Наше бюро преимущественно ведёт гражданские и уголовные дела, а также дела исполнительного производства.',
-    representation2: 'В их числе: строительство в обмен на долю в недвижимости, субподряд, предварительные договоры купли-продажи, купля-продажа, аннулирование и регистрация права собственности, прекращение общей собственности, коммерческие споры, исполнительное производство, любые дела, возникающие из исполнительного права, трудовые споры, правовое положение иностранцев, иски о возмещении вреда вследствие дорожно-транспортных происшествий и несчастных случаев на производстве, а также иные иски о возмещении вреда.',
-    representation3: 'К направлениям деятельности также относятся страховое право, право недвижимости, арендное, договорное, банковское, энергетическое, нефтяное, семейное и корпоративное право.',
-    mediation: 'Медиация',
+    representation2: 'В их числе:',
+    representation3: 'К направлениям деятельности также относятся:', repList1: ['Строительство в обмен на долю в недвижимости', 'Субподряд', 'Предварительные договоры купли-продажи', 'Купля-продажа', 'Аннулирование и регистрация права собственности', 'Прекращение общей собственности', 'Коммерческие споры', 'Исполнительное производство', 'Любые дела, возникающие из исполнительного права', 'Трудовые споры', 'Правовое положение иностранцев', 'Иски о возмещении вреда вследствие ДТП и несчастных случаев на производстве, а также иные иски о возмещении вреда'], repList2: ['Страховое право', 'Право недвижимости', 'Арендное право', 'Договорное право', 'Банковское право', 'Энергетическое и нефтяное право', 'Семейное право', 'Корпоративное право'],
+    mediation: 'МЕДИАЦИЯ',
     mediation1: 'С 2022 года при Бюро медиации Антальи оказываются услуги обязательной и добровольной медиации в качестве специализированного медиатора в области коммерческого, трудового и арендного права.',
     mediation2: 'Цель медиации — достижение сторонами соглашения о мирном разрешении спора в короткие сроки и с меньшими расходами, без длительных и изнурительных судебных процедур, влекущих для сторон материальные затраты.',
     mediation3: 'Медиация — это процедура с участием нейтрального и независимого третьего лица, которое помогает сторонам обсудить спор и выработать собственное решение. Переговоры проводятся с соблюдением конфиденциальности и равенства сторон. Медиатор не разрешает спор как судья: решение о достижении соглашения принимают сами стороны.',
@@ -78,7 +78,7 @@ const attrNodes = [...document.querySelectorAll('[data-ia]')].map(el => {
   return { el, attr, key };
 });
 const turkish = { title: document.title, description: metaDescription.content };
-textNodes.forEach(el => { turkish[el.dataset.i] = el.textContent; });
+textNodes.forEach(el => { turkish[el.dataset.i] = el.tagName === 'UL' ? [...el.children].map(li => li.textContent) : el.textContent; });
 attrNodes.forEach(({ el, attr, key }) => { turkish[key] ??= el.getAttribute(attr); });
 translations.tr = turkish;
 
@@ -87,7 +87,11 @@ function setLanguage(lang) {
   root.lang = lang;
   document.title = t.title;
   metaDescription.content = t.description;
-  textNodes.forEach(el => { el.textContent = t[el.dataset.i] ?? turkish[el.dataset.i]; });
+  textNodes.forEach(el => {
+    const v = t[el.dataset.i] ?? turkish[el.dataset.i];
+    if (Array.isArray(v)) el.replaceChildren(...v.map(s => { const li = document.createElement('li'); li.textContent = s; return li; }));
+    else el.textContent = v;
+  });
   attrNodes.forEach(({ el, attr, key }) => el.setAttribute(attr, t[key] ?? turkish[key]));
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   const src = mapFrame.src.replace(/&hl=\w+/, '') + '&hl=' + lang;
