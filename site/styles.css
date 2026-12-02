@@ -74,8 +74,7 @@ h1{font:400 clamp(36px,4.3vw,84px)/1.15 Georgia,serif;white-space:nowrap;letter-
 
 /* ------------------------------------------------------------ Bölümler */
 .editorial-flow{position:relative;isolation:isolate;background:var(--wine)}
-.flow-art{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;opacity:.22}
-.flow-art svg{height:100%;width:calc(100% + 240px);margin-left:-120px}
+.practice>.practice-mark{position:absolute;z-index:-1;right:12%;top:10%;height:84%;width:auto;max-width:none;opacity:.1;pointer-events:none}
 .section{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;padding-top:112px;padding-bottom:85px;z-index:2}
 .section>*{position:relative}
 
@@ -165,7 +164,7 @@ footer a:focus-visible{outline-color:var(--gold)}
     .orbit{animation-name:orbit}
     .orbit-two{animation-name:orbit-two}
     .editorial-flow{view-timeline:--flow block}
-    .flow-art svg{animation:flow linear both;animation-timeline:--flow;animation-range:contain 0% contain 100%;will-change:transform}
+    .practice-mark{animation:flow linear both;animation-timeline:--flow;animation-range:contain 0% contain 100%;will-change:transform}
   }
 }
 @keyframes beam{0%{transform:rotate(-28deg)}12%{transform:rotate(-28deg);animation-timing-function:cubic-bezier(.33333,0,.66667,1)}88%,100%{transform:rotate(0deg)}}
@@ -238,8 +237,7 @@ footer a:focus-visible{outline-color:var(--gold)}
   :lang(ru) h2,:lang(en) h2{font-size:clamp(27px,8.4vw,40px)}
   .service-toggle{font-size:26px;padding-block:28px;overflow-wrap:anywhere}
   .service-inner p{font-size:15px;padding-right:12px}
-  .flow-art{opacity:.17}
-  .flow-art svg{width:calc(100% + 100px);margin-left:-50px}
+  .practice>.practice-mark{right:-22%;top:14%;height:72%;opacity:.08}
   .about{grid-template-columns:1fr;gap:35px}
   .about h2{font-size:clamp(28px,9vw,35px)}
   .portrait{max-width:290px}
@@ -298,5 +296,9 @@ footer a:focus-visible{outline-color:var(--gold)}
 /* İki yana yaslı metin (müşteri isteği, 29.11.2026) */
 .service-inner p,.service-inner li,.about-content p,.principles li{text-align:justify;hyphens:auto}
 .service-inner p:empty{display:none}
-.practice-list{margin:0 45px 16px 0;max-width:950px;color:#EEEAE1c4}
-.practice-list li{margin-bottom:4px;text-align:left}
+.rep-list{margin:0 45px 16px 0;max-width:950px;color:#EEEAE1c4}
+.rep-list li{margin-bottom:4px;text-align:left}
+/* Faaliyet simgeleri (02.12.2026) */
+.service-icon{flex:none;width:clamp(54px,5.2vw,88px);height:clamp(40px,3.8vw,62px);object-fit:contain;object-position:center}
+.service-toggle span[data-i]{min-width:0}
+@media(max-width:600px){.service-icon{width:46px;height:34px}.service-toggle{gap:16px}}

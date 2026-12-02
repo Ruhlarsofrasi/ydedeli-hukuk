@@ -19,6 +19,8 @@ const translations = {
     representation2: 'These include:',
     representation3: 'Fields of practice also include:', repList1: ['Construction in Return for Flats', 'Subcontracting', 'Preliminary Sale Contracts', 'Purchase and Sale', 'Cancellation and Registration of Title Deeds', 'Dissolution of Co-ownership', 'Commercial Cases', 'Enforcement Proceedings', 'All Cases Arising from Enforcement Law', 'Labour Cases', 'Law on Foreigners', 'Compensation Cases Arising from Traffic and Occupational Accidents, and Other Compensation Cases'], repList2: ['Insurance Law', 'Real Estate Law', 'Tenancy Law', 'Contract Law', 'Banking Law', 'Energy and Petroleum Law', 'Family Law', 'Company Law'],
     mediation: 'MEDIATION',
+    decisions: 'CASE LAW',
+    decisions1: 'Current, precedent-setting decisions of local courts, regional courts of appeal and the Court of Cassation relating to our fields of practice are shared here, whether reflected in files in which we act as counsel or identified through our research.',
     mediation1: 'Since 2022, mandatory and voluntary mediation services have been provided under the Antalya Mediation Bureau in the capacity of specialist mediator in Commercial, Labour and Tenancy Law.',
     mediation2: 'Mediation aims for the parties to reach an agreement on resolving the dispute amicably, in a short time and at lower cost, without being exposed to long and exhausting judicial proceedings that place a financial burden on them.',
     mediation3: 'Mediation is a process conducted with the participation of an impartial and independent third person who helps the parties negotiate the dispute and form their own solution. Confidentiality and equality of the parties are fundamental to the meetings. The mediator does not rule on the dispute as a judge would; the parties decide whether an agreement is reached.',
@@ -52,6 +54,8 @@ const translations = {
     representation2: 'В их числе:',
     representation3: 'К направлениям деятельности также относятся:', repList1: ['Строительство в обмен на долю в недвижимости', 'Субподряд', 'Предварительные договоры купли-продажи', 'Купля-продажа', 'Аннулирование и регистрация права собственности', 'Прекращение общей собственности', 'Коммерческие споры', 'Исполнительное производство', 'Любые дела, возникающие из исполнительного права', 'Трудовые споры', 'Правовое положение иностранцев', 'Иски о возмещении вреда вследствие ДТП и несчастных случаев на производстве, а также иные иски о возмещении вреда'], repList2: ['Страховое право', 'Право недвижимости', 'Арендное право', 'Договорное право', 'Банковское право', 'Энергетическое и нефтяное право', 'Семейное право', 'Корпоративное право'],
     mediation: 'МЕДИАЦИЯ',
+    decisions: 'СУДЕБНАЯ ПРАКТИКА',
+    decisions1: 'Здесь публикуются актуальные решения местных судов, региональных апелляционных судов и Высшего кассационного суда, имеющие прецедентное значение для направлений нашей деятельности, — как отражённые в делах, где мы выступаем представителями, так и выявленные в ходе нашей исследовательской работы.',
     mediation1: 'С 2022 года при Бюро медиации Антальи оказываются услуги обязательной и добровольной медиации в качестве специализированного медиатора в области коммерческого, трудового и арендного права.',
     mediation2: 'Цель медиации — достижение сторонами соглашения о мирном разрешении спора в короткие сроки и с меньшими расходами, без длительных и изнурительных судебных процедур, влекущих для сторон материальные затраты.',
     mediation3: 'Медиация — это процедура с участием нейтрального и независимого третьего лица, которое помогает сторонам обсудить спор и выработать собственное решение. Переговоры проводятся с соблюдением конфиденциальности и равенства сторон. Медиатор не разрешает спор как судья: решение о достижении соглашения принимают сами стороны.',
@@ -140,7 +144,7 @@ const flow = document.querySelector('.editorial-flow');
 const part = s => document.querySelector(s);
 const parts = {
   beam: part('.beam'), left: part('.pan-left'), right: part('.pan-right'), bar: part('.hero-progress'),
-  architecture: part('.architecture'), art: part('.art'), ring: part('.orbit'), ringTwo: part('.orbit-two'), flow: part('.flow-art svg')
+  architecture: part('.architecture'), art: part('.art'), ring: part('.orbit'), ringTwo: part('.orbit-two'), flow: part('.practice-mark')
 };
 const clamp = n => Math.max(0, Math.min(1, n));
 let geometry = null, previousY = scrollY, scheduled = false, lastProgress = -1, lastFlow = -1;
