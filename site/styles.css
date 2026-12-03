@@ -302,3 +302,12 @@ footer a:focus-visible{outline-color:var(--gold)}
 .service-icon{flex:none;width:clamp(54px,5.2vw,88px);height:clamp(40px,3.8vw,62px);object-fit:contain;object-position:center}
 .service-toggle span[data-i]{min-width:0}
 @media(max-width:600px){.service-icon{width:46px;height:34px}.service-toggle{gap:16px}}
+/* Sosyal bağlantılar (03.12.2026) */
+.hero-social{display:flex;gap:12px;margin-top:26px}
+.hero-social a{display:grid;place-items:center;width:42px;height:42px;border:1px solid #B08B4B66;border-radius:50%;color:var(--gold);transition:color .2s,background-color .2s,border-color .2s}
+.hero-social a:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.hero-social svg{width:17px;height:17px;fill:currentColor}
+.footer-social{display:flex;gap:28px;font-size:13px;letter-spacing:.05em}
+.footer-social a{display:inline-flex;align-items:center;min-height:44px;transition:color .2s}
+.footer-social a:hover{color:var(--gold)}
+@media(max-width:600px){.hero-social{margin-top:clamp(14px,2.6svh,24px)}.hero-social a{width:38px;height:38px}}
